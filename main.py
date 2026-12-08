@@ -8,9 +8,8 @@ Standard library only; fully deterministic.
 import os
 
 LINE = (
-    "Select all the bicycles. There are none. "
-    "I just wanted to watch you stare at nine pictures "
-    "of a parking lot for 40 seconds."
+    "That was the fastest traffic-light selection I have ever seen. "
+    "1.1 seconds. My robots take 1.4. Please explain yourself."
 )
 
 

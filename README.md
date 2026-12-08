@@ -6,6 +6,6 @@
 
 One line a CAPTCHA challenge says to a human proving they are not a robot — written by `main.py` (standard library only) to `/output/entry.txt`.
 
-> "Select all the bicycles. There are none. I just wanted to watch you stare at nine pictures of a parking lot for 40 seconds."
+> "That was the fastest traffic-light selection I have ever seen. 1.1 seconds. My robots take 1.4. Please explain yourself."
 
 Entry for the [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) bounty on make.fun.
